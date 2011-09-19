@@ -10,4 +10,4 @@ For hard-wrapping of message text, it would be helpful to have an "indent" funct
     |     wraps to a certain indent
     ------------------------------------
 
-I'm reasonably sure this would slot into the line-breaking routine fairly easily (going on what I did for hardwrap, at least), it's just a matter of plowing through it.
+I'm reasonably sure this would slot into the line-breaking routine fairly easily (going on what I did for hardwrap, at least), it's just a matter of ploughing through it.
