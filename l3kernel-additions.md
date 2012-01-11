@@ -18,3 +18,16 @@ A slightly slower option which is closer in spirit to the `\::V \:::` idea is (b
     \cs_new_protected:Npn \x::n #1 \x::: #2 #3 { #1 \x::: { #2 { \exp_not:n {#3} } } }
     \cs_new_protected:Npn \x::x #1 \x::: #2 #3 { #1 \x::: { #2 {#3} } }
     \cs_new_protected:Npn \x::: #1 { \use:x { \exp_not:N #2 } }
+
+### l3prop
+
+Optimize `\prop_put:Nnn` as something like (plus suitable `\tl_to_str:n` of the key)
+
+    \cs_new_protected:Npn \prop_put:Nnn #1#2#3
+      {
+        \cs_set:Npn \prop_tmp:w ##1 \q_prop #2 \q_prop ##2 \q_prop #2 \q_prop ##3 \q_stop
+           { \tl_set:Nn #1 { ##1 \q_prop #2 \q_prop ##2 \q_prop } }
+        \exp_after:wN \prop_tmp:w #1 #2 \q_prop {#3} \q_prop #2 \q_prop {#3} \q_prop \q_stop
+      }
+
+(This does not quite work: `##2` is unbraced.) Also optimize the rest of the prop module: it is used extensively in real-world documents.
