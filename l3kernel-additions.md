@@ -19,6 +19,10 @@ A slightly slower option which is closer in spirit to the `\::V \:::` idea is (b
     \cs_new_protected:Npn \x::x #1 \x::: #2 #3 { #1 \x::: { #2 {#3} } }
     \cs_new_protected:Npn \x::: #1 { \use:x { \exp_not:N #2 } }
 
+### l3prg
+
+Formalize the structure `\prg_map_break: ... \prg_break_point:n { }`. Perhaps deprecate all `\seq_map_break:` and friends in favor of `\prg_map_break:`, since they are all set equal to each other.
+
 ### l3prop
 
 Optimize `\prop_put:Nnn` as something like (plus suitable `\tl_to_str:n` of the key)
