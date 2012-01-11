@@ -1,5 +1,9 @@
 # Possible extensions/additions to l3kernel/expl3
 
+### l3basics
+
+We already have `\use:n`, `\use:x`, and `\use:c`. Perhaps `\use:V` and `\use:v` could be useful (rather than having to worry about what variable is being unpacked, e.g., as a replacement for `\int_use:N` and `\tl_use:N`).
+
 ### l3expan
 
 Expansion functions with an `x` argument are non-expandable of course. This allows faster argument manipulation:
