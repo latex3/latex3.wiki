@@ -2,7 +2,9 @@
 
 ### l3basics
 
-We already have `\use:n`, `\use:x`, and `\use:c`. Perhaps `\use:V` and `\use:v` could be useful (rather than having to worry about what variable is being unpacked, e.g., as a replacement for `\int_use:N` and `\tl_use:N`).
+* We already have `\use:n`, `\use:x`, and `\use:c`. Perhaps `\use:V` and `\use:v` could be useful (rather than having to worry about what variable is being unpacked, e.g., as a replacement for `\int_use:N` and `\tl_use:N`).
+
+* Better error message for the case `\cs_new:Npn test: { }`. Currently it's "Command `t` is already defined".
 
 ### l3expan
 
