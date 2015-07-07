@@ -2,7 +2,9 @@ In no order whatsoever:
 
 * Post-TL'15 update policy for LaTeX2e.
 
-* EU1 / EU2 and what should `fontenc` natively support going forwards: having two Unicode encodings is odd but does mean that there can be engine-dependent set up.
+* Unicode and encodings:
+    * EU1 / EU2 and what should `fontenc` natively support going forwards: having two Unicode encodings is odd but does mean that there can be engine-dependent set up. 
+    * What to do about `xunicode` (copy some of it, basically)
 
 * If adopting XeTeX/LuaTeX support, do we need to provide engine booleans?
 
