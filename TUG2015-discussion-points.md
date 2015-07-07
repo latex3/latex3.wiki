@@ -1,5 +1,9 @@
 In no order whatsoever:
 
+# Big issues
+
+* How to jump the chasm?
+
 # 2e going forwards
 
 * Post-TL'15 update policy for LaTeX2e
