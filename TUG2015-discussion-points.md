@@ -34,3 +34,5 @@ In no order whatsoever:
 * (David, Barbara, Will, ?): What is the canonical source for control sequence names in maths?
 
 * File fidelity: reasons for `\pdfmdfivesum` in XeTeX request
+
+* `l3build` testing: open pull request
