@@ -8,6 +8,8 @@ In no order whatsoever:
     * EU1 / EU2 and what should `fontenc` natively support going forwards: having two Unicode encodings is odd but does mean that there can be engine-dependent set up. 
     * What to do about `xunicode` (copy some of it, basically)
 
+* LuaTeX support as per current 'live' discussion on the LaTeX-L list
+
 * If adopting XeTeX/LuaTeX support, do we need to provide engine booleans?
 
 # l3 
