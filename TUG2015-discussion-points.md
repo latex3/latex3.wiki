@@ -32,6 +32,8 @@ In no order whatsoever:
 
 * Left-to-right support, including what should be `expl3` coverage at present, long-term engine support, pushing for one model in XeTeX/LuaTeX, _etc._
 
+* Language support (`babel`-esque but perhaps more akin to `translator` or ...)
+
 * Go through GitHub issues and decide what should be done about most of them?
 
 # Misc
