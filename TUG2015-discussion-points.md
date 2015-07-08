@@ -26,12 +26,13 @@ In no order whatsoever:
 
 * What are we doing about (x)templates? Would a new approach, merging in the ideas from the LDB, give us a better platform ('LaTeX Style Sheets')?
 
-* How do we see document syntax/`xparse`, in particular the space-at-end business but also placement of options args (_cf._ Will's `fontspec` change), native arg types in a new format, recent request on LaTeX-L for new arg types
+* How do we see document syntax/`xparse`, in particular the space-at-end business but also placement of options args (_cf._ Will's `fontspec` change), native arg types in a new format, recent request on LaTeX-L for new arg types (sub-/super-script)
 
 * So how about Github then? Open contributions/pull request a good thing or not? Technical issues (_cf._ request for `\pdfmdfivesum` in XeTeX)
 
 * Left-to-right support, including what should be `expl3` coverage at present, long-term engine support, pushing for one model in XeTeX/LuaTeX, _etc._
 
+* Go through GitHub issues and decide what should be done about most of them?
 
 # Misc
 
