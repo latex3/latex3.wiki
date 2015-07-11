@@ -28,7 +28,7 @@ In no order whatsoever:
 
 * How do we see document syntax/`xparse`, in particular the space-at-end business but also placement of options args (_cf._ Will's `fontspec` change), native arg types in a new format, recent request on LaTeX-L for new arg types (sub-/super-script)
 
-* So how about Github then? Open contributions/pull request a good thing or not? Technical issues (_cf._ request for `\pdfmdfivesum` in XeTeX)
+* So how about Github then? Open contributions/pull request a good thing or not? Technical issues (_cf._ request for `\(pdf)mdfivesum` in XeTeX)
 
 * Left-to-right support, including what should be `expl3` coverage at present, long-term engine support, pushing for one model in XeTeX/LuaTeX, _etc._
 
@@ -40,6 +40,6 @@ In no order whatsoever:
 
 * (David, Barbara, Will, ?): What is the canonical source for control sequence names in maths?
 
-* File fidelity: reasons for `\pdfmdfivesum` in XeTeX request
+* File fidelity: reasons for `\(pdf)mdfivesum` in XeTeX request
 
 * `l3build` testing: open pull request
