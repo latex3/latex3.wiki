@@ -36,6 +36,8 @@ In no order whatsoever:
 
 * Go through GitHub issues and decide what should be done about most of them?
 
+* 'Certified code'?
+
 # Misc
 
 * (David, Barbara, Will, ?): What is the canonical source for control sequence names in maths?
